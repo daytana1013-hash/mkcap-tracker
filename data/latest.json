@@ -1,97 +1,97 @@
 {
-  "updated": "20261222",
-  "updated_at": "2026-12-22 16:36",
+  "updated": "20261223",
+  "updated_at": "2026-12-23 16:27",
   "source": "Yahoo Finance (15분 지연)",
   "stocks": [
     {
       "ticker": "005930",
       "name": "삼성전자",
       "market": "KOSPI",
-      "price": 178900,
+      "price": 180800,
       "mkcap_eok": 0,
       "chg_rate": 0.0,
-      "date": "20261222",
-      "updated_at": "2026-12-22 16:36"
+      "date": "20261223",
+      "updated_at": "2026-12-23 16:26"
     },
     {
       "ticker": "066570",
       "name": "LG전자",
       "market": "KOSPI",
-      "price": 167600,
+      "price": 168500,
       "mkcap_eok": 0,
       "chg_rate": 0.0,
-      "date": "20261222",
-      "updated_at": "2026-12-22 16:36"
+      "date": "20261223",
+      "updated_at": "2026-12-23 16:26"
     },
     {
       "ticker": "034220",
       "name": "LG디스플레이",
       "market": "KOSPI",
-      "price": 6930,
+      "price": 6980,
       "mkcap_eok": 0,
       "chg_rate": 0.0,
-      "date": "20261222",
-      "updated_at": "2026-12-22 16:36"
+      "date": "20261223",
+      "updated_at": "2026-12-23 16:26"
     },
     {
       "ticker": "213420",
       "name": "덕산네오룩스",
       "market": "KOSDAQ",
-      "price": 18520,
+      "price": 18450,
       "mkcap_eok": 0,
       "chg_rate": 0.0,
-      "date": "20261222",
-      "updated_at": "2026-12-22 16:36"
+      "date": "20261223",
+      "updated_at": "2026-12-23 16:26"
     },
     {
       "ticker": "009150",
       "name": "삼성전기",
       "market": "KOSPI",
-      "price": 943000,
+      "price": 929000,
       "mkcap_eok": 0,
       "chg_rate": 0.0,
-      "date": "20261222",
-      "updated_at": "2026-12-22 16:36"
+      "date": "20261223",
+      "updated_at": "2026-12-23 16:26"
     },
     {
       "ticker": "011070",
       "name": "LG이노텍",
       "market": "KOSPI",
-      "price": 336000,
+      "price": 343500,
       "mkcap_eok": 0,
       "chg_rate": 0.0,
-      "date": "20261222",
-      "updated_at": "2026-12-22 16:36"
+      "date": "20261223",
+      "updated_at": "2026-12-23 16:26"
     },
     {
       "ticker": "353200",
       "name": "대덕전자",
       "market": "KOSPI",
-      "price": 79800,
+      "price": 79200,
       "mkcap_eok": 0,
       "chg_rate": 0.0,
-      "date": "20261222",
-      "updated_at": "2026-12-22 16:36"
+      "date": "20261223",
+      "updated_at": "2026-12-23 16:26"
     },
     {
       "ticker": "222800",
       "name": "심텍",
       "market": "KOSDAQ",
-      "price": 104900,
+      "price": 100900,
       "mkcap_eok": 0,
       "chg_rate": 0.0,
-      "date": "20261222",
-      "updated_at": "2026-12-22 16:36"
+      "date": "20261223",
+      "updated_at": "2026-12-23 16:26"
     },
     {
       "ticker": "356860",
       "name": "티엘비",
       "market": "KOSDAQ",
-      "price": 45350,
+      "price": 44000,
       "mkcap_eok": 0,
       "chg_rate": 0.0,
-      "date": "20261222",
-      "updated_at": "2026-12-22 16:36"
+      "date": "20261223",
+      "updated_at": "2026-12-23 16:26"
     },
     {
       "ticker": "007810",
@@ -100,88 +100,88 @@
       "price": 70000,
       "mkcap_eok": 0,
       "chg_rate": 0.0,
-      "date": "20261222",
-      "updated_at": "2026-12-22 16:36"
+      "date": "20261223",
+      "updated_at": "2026-12-23 16:26"
     },
     {
       "ticker": "064760",
       "name": "티씨케이",
       "market": "KOSDAQ",
-      "price": 176100,
+      "price": 173700,
       "mkcap_eok": 0,
       "chg_rate": 0.0,
-      "date": "20261222",
-      "updated_at": "2026-12-22 16:36"
+      "date": "20261223",
+      "updated_at": "2026-12-23 16:27"
     },
     {
       "ticker": "195870",
       "name": "해성디에스",
       "market": "KOSPI",
-      "price": 47100,
+      "price": 48600,
       "mkcap_eok": 0,
       "chg_rate": 0.0,
-      "date": "20261222",
-      "updated_at": "2026-12-22 16:36"
+      "date": "20261223",
+      "updated_at": "2026-12-23 16:27"
     },
     {
       "ticker": "272290",
       "name": "이녹스첨단소재",
       "market": "KOSDAQ",
-      "price": 13780,
+      "price": 13840,
       "mkcap_eok": 0,
       "chg_rate": 0.0,
-      "date": "20261222",
-      "updated_at": "2026-12-22 16:36"
+      "date": "20261223",
+      "updated_at": "2026-12-23 16:27"
     },
     {
       "ticker": "051370",
       "name": "인터플렉스",
       "market": "KOSDAQ",
-      "price": 5360,
+      "price": 5370,
       "mkcap_eok": 0,
       "chg_rate": 0.0,
-      "date": "20261222",
-      "updated_at": "2026-12-22 16:36"
+      "date": "20261223",
+      "updated_at": "2026-12-23 16:27"
     },
     {
       "ticker": "000150",
       "name": "두산",
       "market": "KOSPI",
-      "price": 656000,
+      "price": 665000,
       "mkcap_eok": 0,
       "chg_rate": 0.0,
-      "date": "20261222",
-      "updated_at": "2026-12-22 16:36"
+      "date": "20261223",
+      "updated_at": "2026-12-23 16:27"
     },
     {
       "ticker": "020150",
       "name": "롯데에너지머티리얼즈",
       "market": "KOSPI",
-      "price": 44950,
+      "price": 44900,
       "mkcap_eok": 0,
       "chg_rate": 0.0,
-      "date": "20261222",
-      "updated_at": "2026-12-22 16:36"
+      "date": "20261223",
+      "updated_at": "2026-12-23 16:27"
     },
     {
       "ticker": "336370",
       "name": "솔루스첨단소재",
       "market": "KOSPI",
-      "price": 5570,
+      "price": 5690,
       "mkcap_eok": 0,
       "chg_rate": 0.0,
-      "date": "20261222",
-      "updated_at": "2026-12-22 16:36"
+      "date": "20261223",
+      "updated_at": "2026-12-23 16:27"
     },
     {
       "ticker": "120110",
       "name": "코오롱인더",
       "market": "KOSPI",
-      "price": 36100,
+      "price": 36950,
       "mkcap_eok": 0,
       "chg_rate": 0.0,
-      "date": "20261222",
-      "updated_at": "2026-12-22 16:36"
+      "date": "20261223",
+      "updated_at": "2026-12-23 16:27"
     },
     {
       "ticker": "077360",
@@ -190,28 +190,28 @@
       "price": 7640,
       "mkcap_eok": 0,
       "chg_rate": 0.0,
-      "date": "20261222",
-      "updated_at": "2026-12-22 16:36"
+      "date": "20261223",
+      "updated_at": "2026-12-23 16:27"
     },
     {
       "ticker": "039030",
       "name": "이오테크닉스",
       "market": "KOSDAQ",
-      "price": 301000,
+      "price": 296000,
       "mkcap_eok": 0,
       "chg_rate": 0.0,
-      "date": "20261222",
-      "updated_at": "2026-12-22 16:36"
+      "date": "20261223",
+      "updated_at": "2026-12-23 16:27"
     },
     {
       "ticker": "066900",
       "name": "디에이피",
       "market": "KOSDAQ",
-      "price": 1725,
+      "price": 1722,
       "mkcap_eok": 0,
       "chg_rate": 0.0,
-      "date": "20261222",
-      "updated_at": "2026-12-22 16:36"
+      "date": "20261223",
+      "updated_at": "2026-12-23 16:27"
     }
   ]
 }
